@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basics project</title>
+  </head>
+  <body>
+    <style>
+      body {
+        text-align: center;
+        background: #fac6d2;
+      }
+
+      h1 {
+        text-align: center;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+        font-size: 32px;
+        font-weight: 400;
+        display: block;
+        width: 500px;
+        padding: 1px;
+        margin: 0 auto;
+        font-weight: 200;
+        border-radius: 10px;
+        background: #fde2eb;
+      }
+
+      h2 {
+        text-align: center;
+        font-size: 24px;
+        font-style: italic;
+        font-weight: 600;
+        display: block;
+        padding-top: 20px;
+        margin: 0 auto;
+        color: #e94b2f;
+      }
+      .main {
+        font-size: 50px;
+        font-weight: 600;
+        color: #e94b2f;
+      }
+      p {
+        text-align: center;
+        font-family:
+          "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+        font-size: 16px;
+        font-display: block;
+        margin: 0 auto;
+        font-weight: 100;
+        font-style: unset;
+      }
+      .after {
+        font-size: 20px;
+        font-weight: 600;
+        color: #e94b2f;
+      }
+      div {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        font-weight: 400;
+        font-style: oblique;
+        font-size: 16px;
+      }
+      button {
+        border-radius: 25px;
+        margin: 0 auto;
+        display: block;
+        background-color: #fff;
+        border: 1px solid #e94b2f;
+        color: brown;
+        font-size: 15px;
+        line-height: 22px;
+        padding: 16px 24px;
+        transition: all 500ms ease-in-out;
+        box-shadow: 4px 6px 4px 4px rgba(216, 67, 67, 0.212);
+      }
+      button:hover {
+        color: #fff;
+        background: #e94b2f;
+        cursor:pointer;}
+    </style>
+
+    <h1><strong>A Tale of Two Eras</strong></h1>
+
+    <h2>From Wattpad Drama to Substack Deep Dives</h2>
+
+    <hr />
+    <br />
+    <img
+      src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/923/original/proj_pic.jpeg?1795508098"
+      alt="A woman sitting at a table surrounded by wattpad illustrations"
+      width="200"
+    />
+    <p>
+      <span class="main">U </span>
+      nder the blanket, 12:30 am, lights off, phone brightness at its lowest.
+      There I was in my peak Wattpad era, reading about Mr. Sterling and the
+      poor girl who fell in love with him after a five-minute encounter. And
+      now? Welcome to my Substack era sitting in the car or on a matatu, reading
+      about premonitions, trying to understand why I experience them, and
+      connecting my current habits to past traumas. The irony is, my brain
+      treats both platforms like a one-time pass. I couldn’t tell you the plot
+      of a single Wattpad story I lost sleep over, and Substack isn't much
+      better. I’ll read a deeply researched newsletter, nod along like I’ve
+      finally unlocked the secret to why I am the way I am, and five minutes
+      later, go right back to doing the exact toxic habit I just blamed on my
+      childhood. Different app, same amnesia.
+    </p>
+    <hr />
+    <span class="after"
+      >Curious about the shift from a writer's perspective❓</span
+    >
+    <a
+      href="https://substack.com/@simonkjones/note/p-115143134?r=5srs4c"
+      target="_blank"
+      >Read more</a
+    >
+
+    <div><strong>Before you scroll away, settle the debate for me</strong></div>
+    <button>Cast your vote</button>
+
+    <script>
+      function chooseEra() {
+        let Era = prompt("Wattpad Era or Substack Era?");
+        if (Era === "Wattpad Era") {
+          let Username = prompt("What is your Wattpad username?");
+          let trope = prompt("Billionaire or Mafia?");
+          let habit = prompt("Under the blanket or In class?");
+          alert(
+            "Got you," +
+              Username +
+              " reading " +
+              trope +
+              " stories while hiding " +
+              habit +
+              " classic peak Wattpad behavior.",
+          );
+        }
+        if (Era === "Substack Era") {
+          let Username = prompt("What is your Substack username?");
+          let topic = prompt("Trauma essays or Internet Culture?");
+          let habit = prompt(" forget it in 5 minutes or repeat the habit?");
+          alert(
+            "Got you, " + Username + " reading " + topic + " just to " + habit,
+          );
+        }
+      }
+      let button = document.querySelector("button");
+      button.addEventListener("click", chooseEra);
+    </script>
+  </body>
+</html>
